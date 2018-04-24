@@ -33,7 +33,7 @@ If you got an error message in the above section, then you need to install ruby 
 ### Pre-check rails installation
 If you have installed the ruby newly, then you need to install rails anyway. But, if you already had ruby installed, then verify if you also have rails installed already - `rails -v`
 
-This should return below error message if not already installed - 
+This should return below error message if not already installed -  
 `
 The program 'rails' is currently not installed. You can install it by typing: 
 sudo apt install ruby-railties
