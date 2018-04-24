@@ -3,14 +3,12 @@
 ### Pre-check ruby installation
 Make sure that you don't already have any version on ruby installed in your system. You can do that by checking the ruby version. Type this command in the terminal window - `ruby -v` .
 
-If your output is an error message, then there is no ruby installed - 
-
+If your output is an error message, then there is no ruby installed -  
 `The program 'ruby' is currently not installed. You can install it by typing: 
 sudo apt install ruby
 `
 
-If your output is a valid version number, then you already have ruby installed. **You can skip this installation step** - 
-
+If your output is a valid version number, then you already have ruby installed. **You can skip this installation step** -  
 `
 ruby 2.3.1p112 (2016-04-26) [x86_64-linux-gnu]
 `
@@ -39,8 +37,7 @@ The program 'rails' is currently not installed. You can install it by typing:
 sudo apt install ruby-railties
 `
 
-If your output is a valid version number, then you already have ruby installed. **You can skip this installation step** -
-
+If your output is a valid version number, then you already have ruby installed. **You can skip this installation step** -  
 `
 Rails 4.2.6
 `
