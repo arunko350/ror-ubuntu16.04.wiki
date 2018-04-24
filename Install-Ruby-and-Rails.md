@@ -44,7 +44,7 @@ Rails 4.2.6
 
 ### Rails installation steps
 1. Open a terminal window
-2. Enter the command - `sudo apt install ruby-railties`
+2. Enter the command - `sudo apt install ruby-railties bundler`
 3. Press _'Y'_ when you are prompted for Yes or No
 4. This should now install the latest stable release of rails into your system
    > If you get any error, then please browse around the internet if someone already have the same error and had got a solution for it. If not, then raise an issue [HERE](https://github.com/arunko350/ror-ubuntu16.04/issues/new) mentioning the complete error message.
