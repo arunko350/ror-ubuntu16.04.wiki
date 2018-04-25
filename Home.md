@@ -2,5 +2,5 @@
 
 ##### Table of Contents  
 [Home](https://github.com/arunko350/ror-ubuntu16.04/wiki)
- - [Install Ruby and Rails](https://github.com/arunko350/ror-ubuntu16.04/wiki/Install-Ruby-and-Rails)
  - [Install Dependencies](https://github.com/arunko350/ror-ubuntu16.04/wiki/Install-Dependencies)
+ - [Install Ruby and Rails](https://github.com/arunko350/ror-ubuntu16.04/wiki/Install-Ruby-and-Rails)
