@@ -4,7 +4,7 @@
 Make sure that you don't already have any version on ruby installed in your system. You can do that by checking the ruby version. Type this command in the terminal window - `ruby -v` .
 
 If your output is an error message, then there is no ruby installed -  
-`The program 'ruby' is currently not installed. You can install it by typing: 
+`The program 'ruby' is currently not installed. You can install it by typing:  
 sudo apt install ruby
 `
 
@@ -33,7 +33,7 @@ If you have installed the ruby newly, then you need to install rails anyway. But
 
 This should return below error message if not already installed -  
 `
-The program 'rails' is currently not installed. You can install it by typing: 
+The program 'rails' is currently not installed. You can install it by typing:  
 sudo apt install ruby-railties
 `
 
